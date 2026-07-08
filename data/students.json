@@ -1,0 +1,20 @@
+[
+    {
+        "student_id": 1,
+        "name": "apurva",
+        "age": 21,
+        "course": "bca",
+        "city": "nahik",
+        "phone": "8329034400",
+        "email": "apurvabhamare102@gmail.com"
+    },
+    {
+        "student_id": 3,
+        "name": "shubham patil",
+        "age": "23",
+        "course": "bsc",
+        "city": "pune",
+        "phone": "9960077349",
+        "email": "shubhambhamare@gmail.com"
+    }
+]
