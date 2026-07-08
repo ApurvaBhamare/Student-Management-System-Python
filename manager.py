@@ -1,6 +1,8 @@
 import json
 import os
 import csv
+
+from colorama import Fore
 from student import Student
 
 
@@ -48,7 +50,8 @@ class StudentManager:
         self.students.append(student.to_dict())
         self.save_students()
 
-        print("\n✅ Student Added Successfully.")
+        # print("\n✅ Student Added Successfully.")
+        print(Fore.GREEN + "✅ Student Added Successfully.")
 
     # VIEW STUDENTS
     def view_students(self):
@@ -117,7 +120,8 @@ class StudentManager:
 
                 self.save_students()
 
-                print("\n✅ Student Updated Successfully.")
+                # print("\n✅ Student Updated Successfully.")
+                print(Fore.GREEN + "✅ Student Updated Successfully.")
                 return
 
         print("\n❌ Student Not Found.")
@@ -132,7 +136,8 @@ class StudentManager:
                 self.students.remove(student)
                 self.save_students()
 
-                print("\n✅ Student Deleted Successfully.")
+                # print("\n✅ Student Deleted Successfully.")
+                print(Fore.GREEN + "✅ Student Deleted Successfully.")
                 return
 
         print("\n❌ Student Not Found.")
@@ -168,4 +173,5 @@ class StudentManager:
                     student["email"]
                 ])
 
-        print("\n✅ CSV Exported Successfully.")
+        # print("\n✅ CSV Exported Successfully.")
+        print(Fore.GREEN + "✅ CSV Exported Successfully.")

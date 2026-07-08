@@ -1,5 +1,9 @@
 from manager import StudentManager
 from utils import validate_email, validate_phone, validate_age
+from colorama import Fore, Style, init
+
+init(autoreset=True)
+
 
 manager = StudentManager()
 
@@ -28,7 +32,8 @@ while True:
         age = input("Enter Age: ")
 
         if not validate_age(age):
-            print("❌ Invalid Age")
+            # print("❌ Invalid Age")
+            print(Fore.RED + "❌ Invalid Age")
             continue
 
         course = input("Enter Course: ")
@@ -38,13 +43,15 @@ while True:
         phone = input("Enter Phone Number: ")
 
         if not validate_phone(phone):
-            print("❌ Invalid Phone Number")
+            # print("❌ Invalid Phone Number")
+            print(Fore.RED + "❌ Invalid Phone Number")
             continue
 
         email = input("Enter Email: ")
 
         if not validate_email(email):
-            print("❌ Invalid Email")
+            # print("❌ Invalid Email")
+            print(Fore.RED + "❌ Invalid Email")
             continue
 
         manager.add_student(
@@ -96,5 +103,5 @@ while True:
         break
 
     else:
-
-        print("\n❌ Invalid Choice")
+          print(Fore.YELLOW + "⚠ Invalid Choice")
+        # print("\n❌ Invalid Choice")

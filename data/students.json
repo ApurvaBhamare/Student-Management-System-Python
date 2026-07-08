@@ -1,14 +1,5 @@
 [
     {
-        "student_id": 1,
-        "name": "apurva",
-        "age": 21,
-        "course": "bca",
-        "city": "nahik",
-        "phone": "8329034400",
-        "email": "apurvabhamare102@gmail.com"
-    },
-    {
         "student_id": 3,
         "name": "shubham patil",
         "age": "23",
@@ -16,5 +7,32 @@
         "city": "pune",
         "phone": "9960077349",
         "email": "shubhambhamare@gmail.com"
+    },
+    {
+        "student_id": 4,
+        "name": "apurva",
+        "age": 21,
+        "course": "bca",
+        "city": "nashik",
+        "phone": "8329034400",
+        "email": "apurva102@gmail.com"
+    },
+    {
+        "student_id": 5,
+        "name": "apurva",
+        "age": 12,
+        "course": "sixth",
+        "city": "mumbai",
+        "phone": "8329034400",
+        "email": "apurva@gmail.com"
+    },
+    {
+        "student_id": 6,
+        "name": "prapti",
+        "age": 6,
+        "course": "l kg",
+        "city": "nampur",
+        "phone": "8234569780",
+        "email": "prapti12@gmail.com"
     }
 ]
